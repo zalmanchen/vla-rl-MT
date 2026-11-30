@@ -18,3 +18,9 @@
 | 相似输入、不同目标 | place_a2b_left ↔ place_a2b_right、place_object_scale ↔ place_object_stand | 条件目标冲突、语言是否真正控制动作 |
 | 相似动作、不同约束 | shake_bottle ↔ shake_bottle_horizontally、blocks_ranking_rgb ↔ blocks_ranking_size | 方向与语义条件干扰 |
 | 不相关任务 | click_bell ↔ place_burger_fries ↔ open_microwave | 模型容量和通用梯度干扰 |
+
+
+|  | 单臂 | 双臂/交接 |
+|---|---|---|
+| 原子任务 | 基础抓取、按压、单物体放置 | 数量可能较少 |
+| 复合任务 | 开合、工具、动态、单臂多阶段 | 双臂搬运、多物体、交接 |
