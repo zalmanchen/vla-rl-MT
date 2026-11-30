@@ -9,3 +9,12 @@
 | 动力学 | 准静态、持续运动、冲击/倾倒 |
 | 轨迹统计 | 帧数、夹爪切换次数、双臂切换次数、动作路径长度 |
 
+
+
+| 关系 | 任务例子 | 用来研究什么 |
+|---|---|---|
+| 同技能、不同物体 | click_bell ↔ click_alarmclock、handover_block ↔ handover_mic、open_laptop ↔ open_microwave | 正迁移、技能复用 |
+| 相同技能、不同长度 | stack_blocks_two ↔ stack_blocks_three、stack_bowls_two ↔ stack_bowls_three | 长时序扩展、课程学习 |
+| 相似输入、不同目标 | place_a2b_left ↔ place_a2b_right、place_object_scale ↔ place_object_stand | 条件目标冲突、语言是否真正控制动作 |
+| 相似动作、不同约束 | shake_bottle ↔ shake_bottle_horizontally、blocks_ranking_rgb ↔ blocks_ranking_size | 方向与语义条件干扰 |
+| 不相关任务 | click_bell ↔ place_burger_fries ↔ open_microwave | 模型容量和通用梯度干扰 |
